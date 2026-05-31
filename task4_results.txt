@@ -1,0 +1,13 @@
+TASK 4: SALES PREDICTION
+------------------------
+Dataset shape: (200, 4)
+Training rows: 160
+Testing rows: 40
+MAE: 1.4608
+RMSE: 1.7816
+R2 Score: 0.8994
+
+Model coefficients:
+Radio        0.1892
+TV           0.0447
+Newspaper    0.0028
